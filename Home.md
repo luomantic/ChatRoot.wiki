@@ -1,4 +1,4 @@
-### Welcome to the ChatRoot WIKI!  
+### Welcome to the ChatRoot WIKI!  18-06-09
 - 刚刚完成文字对聊，还有细节需要优化：  
 1.增加人物头像    
 2.调整对话框的大小   
